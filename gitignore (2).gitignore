@@ -1,0 +1,28 @@
+﻿# 🔹 Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+dist/
+build/
+*.egg-info/
+
+# 🔹 Виртуальные окружения
+venv/
+.venv/
+env/
+
+# 🔹 IDE и редакторы кода
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 🔹 Файлы ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 🔹 Данные приложения (раскомментируйте строку ниже, если не хотите коммитить вашу библиотеку)
+# books.json
